@@ -1,0 +1,620 @@
+{
+ "modules": [
+  {
+   "id": "M1",
+   "n": 1,
+   "title": "Estrutura, Liquidez e Reversões",
+   "level": "Iniciante → Avançado",
+   "desc": "Ler a estrutura, localizar o preço no quadrante, identificar a liquidez que importa e esperar a confirmação certa antes de entrar.",
+   "sources": [
+    "V1",
+    "V2"
+   ],
+   "thumb": {
+    "path": [
+     70,
+     30,
+     44,
+     36,
+     42,
+     26,
+     52
+    ],
+    "seg": [
+     5,
+     3,
+     2,
+     2,
+     2,
+     5
+    ],
+    "seed": 4,
+    "ann": [
+     {
+      "t": "hline",
+      "y": 48,
+      "role": "eq",
+      "label": "",
+      "x1": null,
+      "x2": null,
+      "tip": "",
+      "step": 0
+     },
+     {
+      "t": "mark",
+      "x": 13,
+      "role": "sweep",
+      "label": "",
+      "pos": "b",
+      "tip": "",
+      "step": 0
+     },
+     {
+      "t": "hline",
+      "y": 40,
+      "role": "structure",
+      "label": "",
+      "x1": 8,
+      "x2": 18,
+      "tip": "",
+      "step": 0
+     }
+    ]
+   },
+   "lessons": [
+    {
+     "id": "L1",
+     "n": 1,
+     "title": "Estrutura de mercado: impulsão, correcção e BOS",
+     "short": "Swings, quebra de estrutura e ponto protegido",
+     "level": "Iniciante",
+     "minutes": 25,
+     "tags": [
+      "estrutura",
+      "swing high",
+      "swing low",
+      "BOS",
+      "higher high",
+      "higher low",
+      "lower high",
+      "lower low",
+      "ponto protegido",
+      "tendência"
+     ],
+     "exercises": 30
+    },
+    {
+     "id": "L2",
+     "n": 2,
+     "title": "Quadrante operacional e Premium/Discount (50%)",
+     "short": "Localização: onde comprar e onde vender",
+     "level": "Iniciante",
+     "minutes": 25,
+     "tags": [
+      "quadrante",
+      "range",
+      "premium",
+      "discount",
+      "equilíbrio",
+      "50%",
+      "fibonacci",
+      "localização"
+     ],
+     "exercises": 30
+    },
+    {
+     "id": "L3",
+     "n": 3,
+     "title": "Liquidez: ERL e IRL",
+     "short": "Qual liquidez importa e porquê",
+     "level": "Intermédio",
+     "minutes": 30,
+     "tags": [
+      "liquidez",
+      "ERL",
+      "IRL",
+      "external range liquidity",
+      "internal range liquidity",
+      "stops",
+      "liquidity pool",
+      "ímã"
+     ],
+     "exercises": 30
+    },
+    {
+     "id": "L4",
+     "n": 4,
+     "title": "Captura de liquidez e indução",
+     "short": "Pavio além do nível e fecho de volta",
+     "level": "Intermédio",
+     "minutes": 25,
+     "tags": [
+      "captura",
+      "liquidity sweep",
+      "indução",
+      "inducement",
+      "stop hunt",
+      "falso rompimento",
+      "confirmação"
+     ],
+     "exercises": 30
+    },
+    {
+     "id": "L5",
+     "n": 5,
+     "title": "Estrutura interna: CHoCH e MSS",
+     "short": "O primeiro sinal de mudança",
+     "level": "Intermédio",
+     "minutes": 30,
+     "tags": [
+      "CHoCH",
+      "change of character",
+      "MSS",
+      "market structure shift",
+      "estrutura interna",
+      "estrutura externa",
+      "fractalidade",
+      "reversão"
+     ],
+     "exercises": 30
+    },
+    {
+     "id": "L6",
+     "n": 6,
+     "title": "Pontos de interesse: Order Block e FVG",
+     "short": "Onde entrar depois do MSS",
+     "level": "Intermédio",
+     "minutes": 25,
+     "tags": [
+      "POI",
+      "ponto de interesse",
+      "order block",
+      "fair value gap",
+      "FVG",
+      "imbalance",
+      "ineficiência",
+      "demand",
+      "supply",
+      "mitigação"
+     ],
+     "exercises": 30
+    },
+    {
+     "id": "L7",
+     "n": 7,
+     "title": "Modelo de entrada: do H1 ao M15",
+     "short": "Contexto → localização → captura → MSS → POI → gestão",
+     "level": "Avançado",
+     "minutes": 35,
+     "tags": [
+      "modelo de entrada",
+      "multi-timeframe",
+      "H1",
+      "M5",
+      "M15",
+      "stop loss",
+      "take profit",
+      "50%",
+      "risco",
+      "R",
+      "execução"
+     ],
+     "exercises": 30
+    },
+    {
+     "id": "L8",
+     "n": 8,
+     "title": "Os quatro cenários de captura: IRL ↔ ERL",
+     "short": "Qual liquidez o mercado vai buscar a seguir",
+     "level": "Avançado",
+     "minutes": 30,
+     "tags": [
+      "cenários",
+      "IRL",
+      "ERL",
+      "continuação",
+      "reversão",
+      "correcção",
+      "captura",
+      "MSS",
+      "alvo"
+     ],
+     "exercises": 29
+    }
+   ]
+  },
+  {
+   "id": "M2",
+   "n": 2,
+   "title": "Indução e Modelo Macro → Micro",
+   "level": "Intermédio → Avançado",
+   "desc": "Evitar as zonas de indução, distinguir pontos fortes e fracos, e executar no timeframe menor com CHoCH, stop no micro e alvo no macro.",
+   "sources": [
+    "V3",
+    "V4"
+   ],
+   "thumb": {
+    "path": [
+     45,
+     22,
+     80,
+     62,
+     71,
+     60,
+     27,
+     92
+    ],
+    "seg": [
+     5,
+     7,
+     4,
+     3,
+     3,
+     6,
+     9
+    ],
+    "seed": 33,
+    "ann": [
+     {
+      "t": "hline",
+      "y": 51,
+      "role": "eq",
+      "label": "",
+      "x1": null,
+      "x2": null,
+      "tip": "",
+      "step": 0
+     },
+     {
+      "t": "zone",
+      "y1": 65.5,
+      "y2": 61,
+      "role": "invalid",
+      "label": "",
+      "x1": 14,
+      "x2": null,
+      "tip": "",
+      "step": 0
+     },
+     {
+      "t": "zone",
+      "y1": 28,
+      "y2": 21.5,
+      "role": "ob",
+      "label": "",
+      "x1": 3,
+      "x2": null,
+      "tip": "",
+      "step": 0
+     }
+    ]
+   },
+   "lessons": [
+    {
+     "id": "L9",
+     "n": 9,
+     "title": "Indução: zona interna vs. zona extrema",
+     "short": "Porque é que a zona \"bonita\" a meio do movimento dá stop",
+     "level": "Intermédio",
+     "minutes": 25,
+     "tags": [
+      "indução",
+      "inducement",
+      "zona extrema",
+      "zona interna",
+      "armadilha",
+      "50%",
+      "demand",
+      "order block",
+      "stop hunt"
+     ],
+     "exercises": 30
+    },
+    {
+     "id": "L10",
+     "n": 10,
+     "title": "Pontos fortes e pontos fracos da estrutura",
+     "short": "O que protege a tendência e o que vai ser quebrado",
+     "level": "Iniciante",
+     "minutes": 20,
+     "tags": [
+      "ponto forte",
+      "ponto fraco",
+      "ponto protegido",
+      "strong high",
+      "weak low",
+      "estrutura",
+      "stop"
+     ],
+     "exercises": 30
+    },
+    {
+     "id": "L11",
+     "n": 11,
+     "title": "Do macro ao micro: H4 → M15 com CHoCH",
+     "short": "Contexto no timeframe maior, gatilho no menor",
+     "level": "Avançado",
+     "minutes": 35,
+     "tags": [
+      "multi-timeframe",
+      "macro",
+      "micro",
+      "H4",
+      "M15",
+      "H1",
+      "M1",
+      "CHoCH",
+      "alinhamento de fluxo",
+      "gatilho",
+      "POI"
+     ],
+     "exercises": 30
+    },
+    {
+     "id": "L12",
+     "n": 12,
+     "title": "Gestão macro→micro: stop no micro, alvo no macro",
+     "short": "Entrada precisa, stop protegido e alvo estrutural",
+     "level": "Avançado",
+     "minutes": 25,
+     "tags": [
+      "stop loss",
+      "take profit",
+      "risco retorno",
+      "R",
+      "macro",
+      "micro",
+      "ponto protegido",
+      "gestão"
+     ],
+     "exercises": 30
+    }
+   ]
+  },
+  {
+   "id": "M3",
+   "n": 3,
+   "title": "Ferramentas em detalhe: OB, FVG, Liquidez e Zonas",
+   "level": "Iniciante → Intermédio",
+   "desc": "As regras de cada ferramenta tal como o autor as ensina nos vídeos de base: validar Order Blocks, executar FVG, mapear stops e usar zonas de oferta e procura. Bom complemento às aulas 3, 4 e 6.",
+   "sources": [
+    "V5",
+    "V6",
+    "V7",
+    "V8"
+   ],
+   "thumb": {
+    "path": [
+     60,
+     44,
+     50,
+     46,
+     72,
+     62,
+     80
+    ],
+    "seg": [
+     4,
+     3,
+     2,
+     4,
+     3,
+     5
+    ],
+    "seed": 51,
+    "over": {
+     "8": {
+      "o": 50.5,
+      "c": 46.5,
+      "h": 51,
+      "l": 45.5
+     },
+     "9": {
+      "o": 46.5,
+      "l": 46,
+      "h": 56,
+      "c": 55.5
+     },
+     "10": {
+      "o": 55.5,
+      "l": 53,
+      "h": 64,
+      "c": 63.5
+     }
+    },
+    "ann": [
+     {
+      "t": "zone",
+      "y1": 51,
+      "y2": 45.5,
+      "role": "ob",
+      "label": "Order Block",
+      "x1": 7,
+      "x2": null,
+      "tip": "Vela contrária antes do deslocamento: marca-se da máxima à mínima.",
+      "step": 0
+     },
+     {
+      "t": "zone",
+      "y1": 53,
+      "y2": 51,
+      "role": "fvg",
+      "label": "",
+      "x1": 8,
+      "x2": 15,
+      "tip": "",
+      "step": 0
+     }
+    ]
+   },
+   "lessons": [
+    {
+     "id": "L13",
+     "n": 13,
+     "title": "Order Blocks: as três regras de validação",
+     "short": "Ineficiência, quebra de estrutura e uso único",
+     "level": "Iniciante",
+     "minutes": 25,
+     "tags": [
+      "order block",
+      "OB",
+      "mitigação",
+      "uso único",
+      "ineficiência",
+      "deslocamento",
+      "BOS",
+      "execução directa"
+     ],
+     "exercises": 30
+    },
+    {
+     "id": "L14",
+     "n": 14,
+     "title": "Fair Value Gap: o modelo de continuação",
+     "short": "Três velas, a lacuna e a execução no primeiro toque",
+     "level": "Iniciante",
+     "minutes": 20,
+     "tags": [
+      "FVG",
+      "fair value gap",
+      "imbalance",
+      "ineficiência",
+      "três velas",
+      "continuação",
+      "vela 2"
+     ],
+     "exercises": 30
+    },
+    {
+     "id": "L15",
+     "n": 15,
+     "title": "Onde estão os stops: mapa completo da liquidez",
+     "short": "Topos e fundos, iguais, linhas de tendência e suportes/resistências",
+     "level": "Iniciante",
+     "minutes": 25,
+     "tags": [
+      "liquidez",
+      "topos iguais",
+      "fundos iguais",
+      "topo duplo",
+      "fundo duplo",
+      "linha de tendência",
+      "suporte",
+      "resistência",
+      "stops",
+      "fluxo principal"
+     ],
+     "exercises": 30
+    },
+    {
+     "id": "L16",
+     "n": 16,
+     "title": "Zonas de oferta e procura",
+     "short": "Acumulação, saída forte e pullback a 50% da zona",
+     "level": "Intermédio",
+     "minutes": 25,
+     "tags": [
+      "oferta",
+      "procura",
+      "supply",
+      "demand",
+      "acumulação",
+      "zona",
+      "pullback",
+      "50%",
+      "Gann box"
+     ],
+     "exercises": 30
+    }
+   ]
+  },
+  {
+   "id": "M4",
+   "n": 4,
+   "title": "Estratégia de Base: um só timeframe",
+   "level": "Iniciante",
+   "desc": "A versão mínima do método: estrutura, POI e localização num único gráfico, com execução directa. Ponto de partida recomendado pelo autor para ganhar consistência com backtest.",
+   "sources": [
+    "V9"
+   ],
+   "thumb": {
+    "path": [
+     45,
+     22,
+     80,
+     62,
+     71,
+     60,
+     27,
+     92
+    ],
+    "seg": [
+     5,
+     7,
+     4,
+     3,
+     3,
+     6,
+     9
+    ],
+    "seed": 33,
+    "ann": [
+     {
+      "t": "hline",
+      "y": 45,
+      "role": "structure",
+      "label": "",
+      "x1": 0,
+      "x2": 8,
+      "tip": "",
+      "step": 0
+     },
+     {
+      "t": "zone",
+      "y1": 28,
+      "y2": 21.5,
+      "role": "ob",
+      "label": "",
+      "x1": 3,
+      "x2": null,
+      "tip": "",
+      "step": 0
+     },
+     {
+      "t": "hline",
+      "y": 51,
+      "role": "eq",
+      "label": "",
+      "x1": null,
+      "x2": null,
+      "tip": "",
+      "step": 0
+     }
+    ]
+   },
+   "lessons": [
+    {
+     "id": "L17",
+     "n": 17,
+     "title": "Estratégia de base: um só timeframe",
+     "short": "Estrutura, POI e localização — e nada mais",
+     "level": "Iniciante",
+     "minutes": 30,
+     "tags": [
+      "estratégia",
+      "começar do zero",
+      "M5",
+      "um timeframe",
+      "estrutura",
+      "POI",
+      "localização",
+      "execução directa",
+      "backtest"
+     ],
+     "exercises": 30
+    }
+   ]
+  }
+ ],
+ "planned": []
+}

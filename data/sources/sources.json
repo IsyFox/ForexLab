@@ -1,0 +1,104 @@
+{
+ "videos": [
+  {
+   "id": "V1",
+   "title": "Como Identificar uma Reversão Antes de Todo Mundo",
+   "channel": "Toni | HackTrading",
+   "url": "https://www.youtube.com/watch?v=X3by2iQsFfo",
+   "status": "transcrição analisada integralmente (Módulo 1)"
+  },
+  {
+   "id": "V2",
+   "title": "Como Operar Liquidez — IRL, ERL e Captura (\"FOREX SMART MONEY SMC\")",
+   "channel": "Toni | HackTrading",
+   "url": "https://www.youtube.com/watch?v=00zgKjNrguM",
+   "status": "transcrição analisada integralmente (Módulo 1)"
+  },
+  {
+   "id": "V3",
+   "title": "Do Contexto ao Alvo: A Estratégia SMC Que Você Estava Procurando",
+   "channel": "Toni | HackTrading",
+   "url": "https://www.youtube.com/watch?v=Ts91YDaJCdg",
+   "status": "transcrição fornecida pelo utilizador (tradução automática, sem minutos) — Módulo 2"
+  },
+  {
+   "id": "V4",
+   "title": "A Armadilha Que Faz Você Tomar Stop Toda Hora",
+   "channel": "Toni | HackTrading",
+   "url": "https://www.youtube.com/watch?v=BSVGSgPZYUM",
+   "status": "transcrição fornecida pelo utilizador (tradução automática, sem minutos) — Módulo 2"
+  },
+  {
+   "id": "V5",
+   "title": "Order Blocks no SMC: Do Macro ao Micro",
+   "channel": "Toni | HackTrading",
+   "url": "https://www.youtube.com/watch?v=y_NVJpcRpF8",
+   "status": "transcrição fornecida pelo utilizador (tradução automática, com minutos) — Módulo 3"
+  },
+  {
+   "id": "V6",
+   "title": "Liquidez no SMC: Como Identificar Onde Estão os Stops",
+   "channel": "Toni | HackTrading",
+   "url": "https://www.youtube.com/watch?v=RkrPbCWUIsc",
+   "status": "transcrição fornecida pelo utilizador (tradução automática, com minutos) — Módulo 3"
+  },
+  {
+   "id": "V7",
+   "title": "Fair Value Gap no SMC: O Jeito Certo de Usar FVG",
+   "channel": "Toni | HackTrading",
+   "url": "https://www.youtube.com/watch?v=hDAJW8nMdtw",
+   "status": "transcrição fornecida pelo utilizador (tradução automática, com minutos) — Módulo 3"
+  },
+  {
+   "id": "V8",
+   "title": "Oferta e Demanda no SMC: Como Encontrar as Melhores Zonas",
+   "channel": "Toni | HackTrading",
+   "url": "https://www.youtube.com/watch?v=g3kcQi9G9Ak",
+   "status": "transcrição fornecida pelo utilizador (tradução automática, com minutos) — Módulo 3"
+  },
+  {
+   "id": "V9",
+   "title": "A Estratégia SMC que Eu Usaria para Começar do Zero",
+   "channel": "Toni | HackTrading",
+   "url": "https://www.youtube.com/watch?v=XbXBG-Lmd9M",
+   "status": "transcrição fornecida pelo utilizador (tradução automática, com minutos) — Módulo 4"
+  }
+ ],
+ "data": {
+  "text": "OHLC de <a href=\"https://github.com/ejtraderLabs/historical-data\" target=\"_blank\" rel=\"noopener\">ejtraderLabs/historical-data</a> (licença Apache 2.0): EUR/USD, GBP/USD, USD/JPY, USD/CHF, AUD/USD, USD/CAD e XAU/USD (ouro em dólares), em M15, M30, H1, H4 e D1, de Nov/2012 a Mar/2022. Preços convertidos da escala inteira da fonte (÷100 000; ÷1 000 no USD/JPY; ÷100 no XAU/USD). Verificação pontual com eventos conhecidos: USD/CHF a 15/01/2015 (fim do piso do SNB) e GBP/USD a 24/06/2016 (referendo do Brexit). Os horários são os do servidor da corretora de origem (sem domingos; abertura semanal às 00:00), consistentes com UTC+2 no inverno / UTC+3 no verão. A fonte não indica a corretora nem se os preços são bid ou mid."
+ },
+ "criteria": [
+  "Swing (estrutura principal): extremo com 3 velas de cada lado; swing interno: 2 velas de cada lado. Confirmado só depois dessas velas (sem olhar para o futuro).",
+  "BOS: fecho da vela além do último swing ainda não quebrado.",
+  "Quadrante: do swing oposto que originou a impulsão (ponto protegido) ao extremo da perna, confirmado quando se forma o swing seguinte; ignorados quadrantes menores que 3×ATR(14).",
+  "50% (equilíbrio) = (máxima + mínima do quadrante) / 2; premium acima, discount abaixo.",
+  "ERL = extremos do quadrante; IRL = swings internos dentro do quadrante a pelo menos 10% dos extremos.",
+  "Captura de liquidez: pavio além do nível com fecho de volta para dentro; um fecho além do nível é rompimento.",
+  "MSS: após a captura, fecho além do swing interno oposto mais recente, até 40 velas e antes de novo extremo.",
+  "FVG: máxima da vela 1 abaixo da mínima da vela 3 (alta) ou o inverso; Order Block: última vela de sentido contrário antes do extremo da captura.",
+  "Plano de referência: entrada no limite proximal do FVG (ou OB), stop 0,1×ATR além do extremo da captura, alvo no 50% (reversões) ou na ERL (continuações); válido só com entrada do lado certo do 50% e relação ≥ 1,5R.",
+  "Simulação: ordem limite; se stop e alvo forem tocados na mesma vela, conta como stop (regra conservadora). Sem spreads, comissões nem swaps.",
+  "Módulo 2 — zona extrema: última vela contrária antes da impulsão que originou o BOS, do lado barato (compras) / caro (vendas) do 50%; zona interna: Order Block formado no quadrante após o BOS, do outro lado do 50%.",
+  "Módulo 2 — macro→micro: macro H4, micro M15. Toque no POI do H4; CHoCH no M15 = fecho além do último topo (compra) / fundo (venda) protegido anterior ao extremo do pullback; invalidação = fecho do M15 além do POI do H4 com margem de 0,25×ATR(H4). Entrada no FVG/OB da perna do CHoCH, stop 0,1×ATR(M15) além do extremo, alvo na ERL do quadrante H4; o gráfico H4 só mostra velas já fechadas.",
+  "Módulo 3 — Order Block (V5): vela contrária (até 3 velas atrás) antes de uma vela com corpo > 1,2×ATR; ineficiência = FVG no deslocamento; quebra de estrutura = BOS no mesmo sentido até 20 velas; uso único = primeiro regresso (regressos separados por mais de 3 velas).",
+  "Módulo 3 — FVG (V7): três velas da mesma cor, lacuna ≥ 0,15×ATR, a favor do último BOS; entrada no limite proximal, stop no extremo da vela 2, alvo 2R.",
+  "Módulo 3 — topos/fundos iguais (V6): dois swings de 2 velas a ≤ 0,1×ATR, entre 4 e 40 velas, sem ultrapassagem entre eles.",
+  "Módulo 3 — oferta/procura (V8): 16 velas com amplitude ≤ 2×ATR; saída por fecho nas 8 velas seguintes, com deslocamento ≥ amplitude; pullback ≥ 50% da zona antes de a zona ser anulada.",
+  "Módulo 4 — estratégia do V9: OB que originou o BOS, do lado certo do 50%; ordem directa no limite proximal; stop 0,1×ATR além do ponto protegido; alvo no extremo do quadrante."
+ ],
+ "limits": [
+  "As marcações de referência resultam de regras determinísticas que implementam a metodologia dos vídeos; o autor aplica-as com discernimento, por isso diferenças pequenas e interpretações alternativas fundamentadas são aceites com tolerância.",
+  "Não há dados M1/M5 na fonte: os exemplos de execução usam M15/M30 em vez do M5 dos vídeos.",
+  "Os vídeos V3 e V4 executam em H1→M1; sem dados M1/M5, o ForexLab usa H4→M15, mantendo a lógica macro→micro.",
+  "O V9 usa M5 e os V3/V8 descem ao M1; sem esses dados, o ForexLab usa M15–H1, mantendo as regras.",
+  "Teste mecânico, Módulos 3–4 (M15–H1, sem custos): FVG do V7 com alvo 1:2 — alvo em ≈32%, ≈ −0,03 a −0,05R/operação; estratégia do V9 — alvo em 26–28%, relação mediana 2,6R, ≈ −0,03 a −0,06R/operação; OB que aguentam o primeiro regresso: 29% (três regras) vs. 9% (só uso único); topos/fundos iguais: 49% capturados, 51% rompidos.",
+  "Teste mecânico, Módulo 1 (2 146 operações terminadas, 2012–2022, sem custos): alvo em 29,8%, relação mediana 2,18R, resultado médio ≈ −0,02R/operação. Módulo 2, H4→M15 (1 831 operações): alvo em 16,0%, relação mediana 5,3R, resultado médio ≈ −0,14R/operação. Não avalia o discernimento do autor, mas mostra que nenhum padrão garante resultados.",
+  "Spreads, custos e deslizamentos não estão incluídos. Dados OHLC não mostram a sequência intrabarra.",
+  "Os diagramas conceptuais são esquemas ilustrativos e estão identificados como tal; nunca são apresentados como dados históricos.",
+  "Contradições entre vídeos explicadas nas aulas: stop do FVG na vela 2 (V7) vs. além do ponto protegido (V3); stop além do OB (V5) vs. no ponto protegido (V3, V9); alvo 50% em reversões (V1) vs. ERL/extremo em continuações (V3, V9); execução directa (V5, V8, V9) vs. com confirmação no micro (V1, V3, V8); CHoCH/MSS com usos diferentes entre V1 e V2."
+ ],
+ "deps": [
+  "TradingView Lightweight Charts 4.2.3 (Apache 2.0), incluída localmente em assets/js/lib/.",
+  "Sem backend, sem contas, sem serviços externos obrigatórios. Progresso guardado no LocalStorage do navegador."
+ ]
+}
