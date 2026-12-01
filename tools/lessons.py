@@ -664,17 +664,67 @@ L17 = dict(id="L17", n=17, title="Estratégia de base: um só timeframe", short=
              "3 · Localização: POI do lado certo do 50%.", "Ordem directa no POI; stop no ponto protegido com folga; alvo no extremo.", "Se o preço não tocar o POI, não executo."])
 LESSONS += [L13, L14, L15, L16, L17]
 
+# ================================================================== MÓDULO 0 — visão geral SMC
+GS = [5, 6, 3, 2, 2, 2, 2, 2, 3, 6]; GP = [72, 40, 82, 66, 72, 61, 68, 50, 46, 58, 92]; g_ = lambda k: wp(GS, k)
+GANN = [hl(72, "structure", "1 · BOS", 0, g_(2) - 1, "O BOS define a direcção e o quadrante (aulas 1 e 17)."),
+        hl(61, "eq", "2 · 50%", 0, None, "Localização: compras só abaixo de 50% (aulas 2 e 9)."),
+        hl(66, "liquidity", "3 · liquidez interna", g_(3), g_(7), "Stops do retalho dentro do quadrante (aulas 3 e 15)."),
+        zone(47, 40.5, "ob", "4 · POI", g_(1) - 1, None, "Order Block / FVG na zona extrema (aulas 6, 13 e 14)."),
+        mark(g_(8), "sweep", "5 · captura", "b", "O preço captura a liquidez e chega ao POI (aula 4)."),
+        hl(55, "structure", "6 · CHoCH/MSS", g_(8), g_(9) + 1, "Confirmação no timeframe menor (aulas 5 e 11)."),
+        hl(44.5, "sl", "7 · stop", g_(9)), hl(82, "tp", "7 · alvo", g_(2), None, "Stop no ponto protegido, alvo na liquidez oposta (aulas 7 e 12).")]
+L0 = dict(id="L0", n=0, title="Smart Money Concepts (SMC): a estratégia em visão geral", short="A lógica do SMC e o mapa completo do curso", level="Iniciante", minutes=20,
+  tags=["smc", "smart money", "smart money concepts", "estratégia", "visão geral", "institucional", "mapa", "resumo"],
+  practiceAll=True,
+  sources=[dict(v="V3", url="https://www.youtube.com/watch?v=Ts91YDaJCdg", t="0:00", note="estratégia do contexto ao alvo"), dict(v="V9", url="https://www.youtube.com/watch?v=XbXBG-Lmd9M", t="00:55", note="as três perguntas"),
+           dict(v="V6", url="https://www.youtube.com/watch?v=RkrPbCWUIsc", t="00:12", note="liquidez e manipulação")],
+  intro="""<p><b>Smart Money Concepts (SMC)</b> é a metodologia ensinada em todos os vídeos de referência. Parte de uma ideia simples: os grandes participantes (\"smart money\", bancos e instituições) movimentam volumes tão grandes que precisam de <b>contraparte</b> — e essa contraparte está nos <b>stops e ordens do retalho</b>. Por isso, antes do movimento real, o preço costuma ir buscar essa <b>liquidez</b>, e deixa no gráfico <b>pegadas</b> (Order Blocks, FVG, quebras de estrutura) que se podem ler (V3, V5, V6).</p>
+<p>Esta aula junta as peças numa só estratégia e indica em que aula cada passo é aprofundado. Se estás a começar, lê-a primeiro e volta a ela sempre que precisares do mapa.</p>""",
+  detail=[("A ideia central", "Liquidez é a contraparte. Quem compra num suporte põe o stop abaixo dele; esses stops são ordens de venda de que a instituição precisa para comprar. Ler o gráfico é perguntar sempre: <i>onde estão os stops?</i> (aulas 3, 4 e 15)."),
+    ("Passo 1 — Estrutura", "Impulsão, correcção e <b>BOS</b> dizem quem controla o preço: com BOS de alta, só compras. O BOS define o <b>quadrante operacional</b>, os <b>pontos fortes</b> (protegidos) e os <b>pontos fracos</b> (alvos) (aulas 1, 10 e 17)."),
+    ("Passo 2 — Localização", "Fibonacci ou Gann box no quadrante: compras abaixo de 50% (discount), vendas acima (premium). Zonas a meio do quadrante, do lado errado do 50%, são <b>indução</b>: armadilhas para o retalho (aulas 2 e 9)."),
+    ("Passo 3 — Liquidez", "Dentro do quadrante acumula-se liquidez (IRL); nos extremos está a ERL. Topos e fundos iguais, linhas de tendência e suportes/resistências são concentrações de stops (aulas 3, 8 e 15)."),
+    ("Passo 4 — Ponto de interesse (POI)", "Onde entrar: <b>Order Block</b> (vela contrária antes do deslocamento que quebrou estrutura) ou <b>FVG</b> (lacuna de três velas). O melhor POI está na <b>zona extrema</b>, por baixo da liquidez (aulas 6, 13, 14 e 16)."),
+    ("Passo 5 — Captura e confirmação", "O preço captura a liquidez e chega ao POI. Duas formas de executar: <b>directa</b> no POI (V5, V8, V9) ou <b>com confirmação</b> — descer ao timeframe menor e esperar CHoCH/MSS (V1, V3, V8) (aulas 4, 5 e 11)."),
+    ("Passo 6 — Gestão", "Stop além do <b>ponto protegido</b>; alvo na <b>liquidez oposta</b>: 50% do quadrante em reversões, extremo/ERL em continuações. Mínimo de 1,5R (aulas 7 e 12)."),
+    ("Duas versões da estratégia", "<b>Base (um só timeframe):</b> estrutura → POI → localização → ordem directa (aula 17). <b>Completa (macro → micro):</b> contexto e POI no H4/H1, gatilho com CHoCH no M15/M1, stop no micro, alvo no macro (aulas 11 e 12)."),
+    ("O que o SMC não é", "Não é uma teoria comprovada sobre o comportamento das instituições: a narrativa da \"manipulação\" é uma interpretação, não algo observável nos dados de preço. É um <b>conjunto de regras de leitura</b> do gráfico. Nos testes mecânicos do ForexLab, nenhuma versão mostrou vantagem antes de custos (alvos atingidos entre 16% e 32%, resultado médio ligeiramente negativo). Trata-o como método de estudo e treina-o com backtest antes de arriscar dinheiro.")],
+  illus=[dict(title="A estratégia SMC num só gráfico", caption="Clica em cada número: a anotação indica a aula onde o passo é aprofundado.", d=D(GP, GS, GANN, seed=91, h=330))],
+  steps=dict(title="A sequência completa, passo a passo", d=D(GP, GS, [dict(a, step=k) for k, a in enumerate([GANN[0], GANN[1], GANN[2], GANN[3], GANN[4], GANN[5], GANN[6]])] + [dict(GANN[7], step=6)], seed=91, h=330,
+      steps=[dict(upto=g_(2), caption="<b>1 · Estrutura:</b> BOS de alta → só compras; quadrante do fundo à máxima."),
+             dict(upto=g_(3), caption="<b>2 · Localização:</b> 50% traçado — compras só na metade de baixo."),
+             dict(upto=g_(7), caption="<b>3 · Liquidez:</b> a correcção deixa topos e fundos internos — stops do retalho (indução)."),
+             dict(upto=g_(7), caption="<b>4 · POI:</b> o Order Block extremo, abaixo de 50% e por baixo da liquidez."),
+             dict(upto=g_(8), caption="<b>5 · Captura:</b> o preço limpa a liquidez interna e toca o POI."),
+             dict(upto=g_(9), caption="<b>6 · Confirmação:</b> CHoCH/MSS no timeframe menor (ou execução directa, na versão de base)."),
+             dict(upto=g_(10), caption="<b>7 · Gestão:</b> stop abaixo do ponto protegido, alvo na máxima do quadrante.")])),
+  compare=[dict(title="Versão de base vs. versão completa", left=dict(label="Base: um timeframe, ordem directa", verdict="neu", d=D(IP, IS, [hl(45, "structure", "BOS", 0, 8), hl(51, "eq", "50%"), zone(28, 21.5, "ob", "POI", i9(1) - 1), mark(i9(6), "entry", "ordem directa", "b")], seed=33)),
+      right=dict(label="Completa: macro → micro com CHoCH", verdict="neu", d=D(MP2, MS2, MICRO[:5], seed=43)),
+      note="A versão de base é a recomendada pelo autor para começar (V9); a completa acrescenta filtro e melhora a relação risco/retorno (V3).")],
+  errors=[dict(title="Usar todos os conceitos ao mesmo tempo", text="Com liquidez, BOS, CHoCH, FVG, OB, indução e vários timeframes no gráfico, qualquer operação parece justificada. Começa pelas três perguntas: estrutura, POI e localização (V9).",
+      d=D(IP, IS, [hl(y, "invalid", "", 0) for y in (30, 38, 47, 55, 63, 71)] + [cross(i9(4), 70, "variáveis a mais")], seed=33)),
+    dict(title="Acreditar que o SMC \"adivinha\" o mercado", text="As regras organizam a leitura, mas a maioria das operações não chega ao alvo. Sem gestão de risco e backtest, nenhum padrão protege a conta.",
+      d=D([30, 50, 44, 62, 48, 40, 54, 36], [4, 3, 4, 4, 3, 4, 4], [mark(wp([4, 3, 4, 4, 3, 4, 4], 4), "entry", "setup \"perfeito\"", "b"), cross(wp([4, 3, 4, 4, 3, 4, 4], 5), 40, "stop")], seed=12))],
+  checklist=["Estrutura: qual foi o último BOS? Compra ou venda?", "Localização: o preço está do lado certo do 50%?", "Liquidez: onde estão os stops que o mercado pode ir buscar?",
+             "POI: há um Order Block/FVG extremo, por baixo (ou por cima) da liquidez?", "Confirmação: execução directa ou espero CHoCH/MSS no micro?", "Gestão: stop no ponto protegido, alvo na liquidez oposta, ≥ 1,5R?"])
+LESSONS.insert(0, L0)
+
 # ------------------------------------------------------------------ escrever
 for L in LESSONS:
-    L["module"] = "M1" if L["n"] <= 8 else "M2" if L["n"] <= 12 else "M3" if L["n"] <= 16 else "M4"
+    L["module"] = "M0" if L["n"] == 0 else "M1" if L["n"] <= 8 else "M2" if L["n"] <= 12 else "M3" if L["n"] <= 16 else "M4"
     L["detail"] = [dict(h=h, html=t) for h, t in L["detail"]]
+    for t in ("smc", "smart money"):
+        if t not in L["tags"]: L["tags"].append(t)
     json.dump(L, open(f"{OUT}/content/lessons/{L['id']}.json", "w"), ensure_ascii=False, separators=(",", ":"))
 
 ex_index = json.load(open(f"{OUT}/content/exercises/index.json"))
 cnt = {}
 for e in ex_index: cnt[e["lesson"]] = cnt.get(e["lesson"], 0) + 1
-def mod_lessons(m): return [dict(id=L["id"], n=L["n"], title=L["title"], short=L["short"], level=L["level"], minutes=L["minutes"], tags=L["tags"], exercises=cnt.get(L["id"], 0)) for L in LESSONS if L["module"] == m]
-MOD = [dict(id="M1", n=1, title="Estrutura, Liquidez e Reversões", level="Iniciante → Avançado",
+def mod_lessons(m): return [dict(id=L["id"], n=L["n"], title=L["title"], short=L["short"], level=L["level"], minutes=L["minutes"], tags=L["tags"], exercises=cnt.get(L["id"], 0) if not L.get("practiceAll") else len(ex_index), all=bool(L.get("practiceAll"))) for L in LESSONS if L["module"] == m]
+MOD = [dict(id="M0", n=0, title="Comece aqui: Smart Money Concepts (SMC)", level="Iniciante",
+            desc="O que é o SMC, a lógica da liquidez e a estratégia completa num só mapa, com a indicação da aula onde cada passo é aprofundado.",
+            sources=["V3", "V6", "V9"], thumb=dict(path=GP, seg=GS, seed=91, ann=[hl(61, "eq", ""), zone(47, 40.5, "ob", "", g_(1) - 1), mark(g_(8), "sweep", "", "b")]), lessons=mod_lessons("M0")),
+       dict(id="M1", n=1, title="Estrutura, Liquidez e Reversões", level="Iniciante → Avançado",
             desc="Ler a estrutura, localizar o preço no quadrante, identificar a liquidez que importa e esperar a confirmação certa antes de entrar.",
             sources=["V1", "V2"], thumb=dict(path=[70, 30, 44, 36, 42, 26, 52], seg=[5, 3, 2, 2, 2, 5], seed=4,
                 ann=[hl(48, "eq", ""), mark(wp([5, 3, 2, 2, 2, 5], 5), "sweep", "", "b"), hl(40, "structure", "", 8, 18)]), lessons=mod_lessons("M1")),

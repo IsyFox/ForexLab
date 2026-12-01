@@ -1,6 +1,100 @@
 {
  "modules": [
   {
+   "id": "M0",
+   "n": 0,
+   "title": "Comece aqui: Smart Money Concepts (SMC)",
+   "level": "Iniciante",
+   "desc": "O que é o SMC, a lógica da liquidez e a estratégia completa num só mapa, com a indicação da aula onde cada passo é aprofundado.",
+   "sources": [
+    "V3",
+    "V6",
+    "V9"
+   ],
+   "thumb": {
+    "path": [
+     72,
+     40,
+     82,
+     66,
+     72,
+     61,
+     68,
+     50,
+     46,
+     58,
+     92
+    ],
+    "seg": [
+     5,
+     6,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     6
+    ],
+    "seed": 91,
+    "ann": [
+     {
+      "t": "hline",
+      "y": 61,
+      "role": "eq",
+      "label": "",
+      "x1": null,
+      "x2": null,
+      "tip": "",
+      "step": 0
+     },
+     {
+      "t": "zone",
+      "y1": 47,
+      "y2": 40.5,
+      "role": "ob",
+      "label": "",
+      "x1": 3,
+      "x2": null,
+      "tip": "",
+      "step": 0
+     },
+     {
+      "t": "mark",
+      "x": 23,
+      "role": "sweep",
+      "label": "",
+      "pos": "b",
+      "tip": "",
+      "step": 0
+     }
+    ]
+   },
+   "lessons": [
+    {
+     "id": "L0",
+     "n": 0,
+     "title": "Smart Money Concepts (SMC): a estratégia em visão geral",
+     "short": "A lógica do SMC e o mapa completo do curso",
+     "level": "Iniciante",
+     "minutes": 20,
+     "tags": [
+      "smc",
+      "smart money",
+      "smart money concepts",
+      "estratégia",
+      "visão geral",
+      "institucional",
+      "mapa",
+      "resumo"
+     ],
+     "exercises": 509,
+     "all": true
+    }
+   ]
+  },
+  {
    "id": "M1",
    "n": 1,
    "title": "Estrutura, Liquidez e Reversões",
@@ -79,9 +173,12 @@
       "lower high",
       "lower low",
       "ponto protegido",
-      "tendência"
+      "tendência",
+      "smc",
+      "smart money"
      ],
-     "exercises": 30
+     "exercises": 30,
+     "all": false
     },
     {
      "id": "L2",
@@ -98,9 +195,12 @@
       "equilíbrio",
       "50%",
       "fibonacci",
-      "localização"
+      "localização",
+      "smc",
+      "smart money"
      ],
-     "exercises": 30
+     "exercises": 30,
+     "all": false
     },
     {
      "id": "L3",
@@ -117,9 +217,12 @@
       "internal range liquidity",
       "stops",
       "liquidity pool",
-      "ímã"
+      "ímã",
+      "smc",
+      "smart money"
      ],
-     "exercises": 30
+     "exercises": 30,
+     "all": false
     },
     {
      "id": "L4",
@@ -135,9 +238,12 @@
       "inducement",
       "stop hunt",
       "falso rompimento",
-      "confirmação"
+      "confirmação",
+      "smc",
+      "smart money"
      ],
-     "exercises": 30
+     "exercises": 30,
+     "all": false
     },
     {
      "id": "L5",
@@ -154,9 +260,12 @@
       "estrutura interna",
       "estrutura externa",
       "fractalidade",
-      "reversão"
+      "reversão",
+      "smc",
+      "smart money"
      ],
-     "exercises": 30
+     "exercises": 30,
+     "all": false
     },
     {
      "id": "L6",
@@ -175,9 +284,12 @@
       "ineficiência",
       "demand",
       "supply",
-      "mitigação"
+      "mitigação",
+      "smc",
+      "smart money"
      ],
-     "exercises": 30
+     "exercises": 30,
+     "all": false
     },
     {
      "id": "L7",
@@ -197,9 +309,12 @@
       "50%",
       "risco",
       "R",
-      "execução"
+      "execução",
+      "smc",
+      "smart money"
      ],
-     "exercises": 30
+     "exercises": 30,
+     "all": false
     },
     {
      "id": "L8",
@@ -217,9 +332,12 @@
       "correcção",
       "captura",
       "MSS",
-      "alvo"
+      "alvo",
+      "smc",
+      "smart money"
      ],
-     "exercises": 29
+     "exercises": 29,
+     "all": false
     }
    ]
   },
@@ -306,9 +424,12 @@
       "50%",
       "demand",
       "order block",
-      "stop hunt"
+      "stop hunt",
+      "smc",
+      "smart money"
      ],
-     "exercises": 30
+     "exercises": 30,
+     "all": false
     },
     {
      "id": "L10",
@@ -324,9 +445,12 @@
       "strong high",
       "weak low",
       "estrutura",
-      "stop"
+      "stop",
+      "smc",
+      "smart money"
      ],
-     "exercises": 30
+     "exercises": 30,
+     "all": false
     },
     {
      "id": "L11",
@@ -346,9 +470,12 @@
       "CHoCH",
       "alinhamento de fluxo",
       "gatilho",
-      "POI"
+      "POI",
+      "smc",
+      "smart money"
      ],
-     "exercises": 30
+     "exercises": 30,
+     "all": false
     },
     {
      "id": "L12",
@@ -365,9 +492,12 @@
       "macro",
       "micro",
       "ponto protegido",
-      "gestão"
+      "gestão",
+      "smc",
+      "smart money"
      ],
-     "exercises": 30
+     "exercises": 30,
+     "all": false
     }
    ]
   },
@@ -463,9 +593,12 @@
       "ineficiência",
       "deslocamento",
       "BOS",
-      "execução directa"
+      "execução directa",
+      "smc",
+      "smart money"
      ],
-     "exercises": 30
+     "exercises": 30,
+     "all": false
     },
     {
      "id": "L14",
@@ -481,9 +614,12 @@
       "ineficiência",
       "três velas",
       "continuação",
-      "vela 2"
+      "vela 2",
+      "smc",
+      "smart money"
      ],
-     "exercises": 30
+     "exercises": 30,
+     "all": false
     },
     {
      "id": "L15",
@@ -502,9 +638,12 @@
       "suporte",
       "resistência",
       "stops",
-      "fluxo principal"
+      "fluxo principal",
+      "smc",
+      "smart money"
      ],
-     "exercises": 30
+     "exercises": 30,
+     "all": false
     },
     {
      "id": "L16",
@@ -522,9 +661,12 @@
       "zona",
       "pullback",
       "50%",
-      "Gann box"
+      "Gann box",
+      "smc",
+      "smart money"
      ],
-     "exercises": 30
+     "exercises": 30,
+     "all": false
     }
    ]
   },
@@ -609,9 +751,12 @@
       "POI",
       "localização",
       "execução directa",
-      "backtest"
+      "backtest",
+      "smc",
+      "smart money"
      ],
-     "exercises": 30
+     "exercises": 30,
+     "all": false
     }
    ]
   }

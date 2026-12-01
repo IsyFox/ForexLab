@@ -8,6 +8,7 @@ Plataforma educativa e estática de estudo do mercado Forex. Tem quatro áreas: 
 
 | Componente | Conteúdo |
 |---|---|
+| Módulo 0 — Comece aqui: SMC | 1 aula de visão geral: a lógica do Smart Money Concepts e a estratégia completa, com ligação às aulas de cada passo |
 | Módulo 1 — Estrutura, Liquidez e Reversões | 8 aulas completas (secções 6.1–6.10), baseadas nos vídeos V1 e V2 |
 | Ilustrações conceptuais | SVG interactivo: anotações on/off, passo a passo, dicas ao clicar, ampliar |
 | Exemplos históricos reais | 6 por aula (bem-sucedidos, malsucedidos, sem confirmação), antes/depois, original/anotado |

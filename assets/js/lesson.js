@@ -35,11 +35,11 @@
      <section class="sec" id="erros"><h2><span class="no">6.7</span>Erros comuns</h2>${L.errors.map((e, i) => `<div class="compare" style="grid-template-columns:1.3fr 1fr;align-items:center;margin-bottom:1rem"><figure data-err="${i}"></figure><div><span class="verdict bad">✗ Erro</span><h3 style="margin-top:.3rem">${e.title}</h3><p class="small">${e.text}</p></div></div>`).join("")}</section>
      <section class="sec" id="checklist"><h2><span class="no">6.8</span>Checklist de identificação</h2><div class="card" style="padding:.4rem 1rem"><ul class="checklist">${L.checklist.map(c => `<li><input type="checkbox" aria-label="${FL.esc(c)}"><span>${c}</span></li>`).join("")}</ul></div></section>
      <section class="sec" id="pratica"><h2><span class="no">6.9</span>Aplicação prática</h2><div class="card" style="padding:1rem;display:flex;gap:1rem;align-items:center;flex-wrap:wrap">
-       <div style="flex:1;min-width:240px"><b>${meta.exercises} exercícios</b> com gráficos históricos reais sobre esta aula (iniciante, intermédio e avançado).</div>
-       <a class="btn primary" href="exercicios.html?aula=${id}">Praticar este tema ▶</a><a class="btn" href="exercicios.html?aula=${id}&aleatorio=1">Exercício aleatório</a></div></section>
+       <div style="flex:1;min-width:240px">${L.practiceAll ? `Esta aula é uma visão geral: pratica com os <b>${meta.exercises} exercícios</b> de todas as aulas, ou começa pela estratégia de base (aula 17).` : `<b>${meta.exercises} exercícios</b> com gráficos históricos reais sobre esta aula (iniciante, intermédio e avançado).`}</div>
+       <a class="btn primary" href="${L.practiceAll ? "exercicios.html?aula=L17" : `exercicios.html?aula=${id}`}">Praticar ${L.practiceAll ? "a estratégia de base" : "este tema"} ▶</a><a class="btn" href="exercicios.html${L.practiceAll ? "?aleatorio=1" : `?aula=${id}&aleatorio=1`}">Exercício aleatório</a></div></section>
      <nav class="lesson-nav" aria-label="Navegação entre aulas">
        ${prev ? `<a class="btn" href="aulas.html?id=${prev.id}">← Aula anterior</a>` : `<span></span>`}
-       <span style="display:flex;gap:.5rem;flex-wrap:wrap"><a class="btn" href="index.html">Regressar aos módulos</a><a class="btn" href="exercicios.html?aula=${id}">Praticar este tema</a>
+       <span style="display:flex;gap:.5rem;flex-wrap:wrap"><a class="btn" href="index.html">Regressar aos módulos</a><a class="btn" href="${L.practiceAll ? "exercicios.html" : `exercicios.html?aula=${id}`}">Praticar este tema</a>
        <button class="btn ${FL.P.lessonDone(id) ? "on" : "primary"}" id="doneBtn">${FL.P.lessonDone(id) ? "✓ Concluída" : "Marcar como concluída"}</button></span>
        ${next ? `<a class="btn" href="aulas.html?id=${next.id}">Aula seguinte →</a>` : `<span></span>`}</nav>
    </article></div>`;
