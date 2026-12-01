@@ -59,8 +59,10 @@ const FL = (() => {
     i.click();
   }
 
-  async function json(p) { const r = await fetch(p); if (!r.ok) throw new Error(p + " " + r.status); return r.json(); }
-  async function text(p) { const r = await fetch(p); return r.ok ? r.text() : ""; }
+  const VER = document.querySelector('meta[name="fl-version"]')?.content || "1";
+  const bust = p => p + (p.includes("?") ? "&" : "?") + "v=" + VER;
+  async function json(p) { const r = await fetch(bust(p)); if (!r.ok) throw new Error(p + " " + r.status); return r.json(); }
+  async function text(p) { const r = await fetch(bust(p)); return r.ok ? r.text() : ""; }
 
   function modal(html) {
     let m = document.getElementById("flModal");
